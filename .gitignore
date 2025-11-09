@@ -1,0 +1,18 @@
+# Build artifacts
+**/sim/alu_simulation
+**/sim/alu_waveform.vcd
+*.vcd
+*.vvp
+*.out
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Legacy docs (consolidated into README)
+features.txt
+REPORT.txt
